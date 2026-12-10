@@ -1,42 +1,73 @@
+# IT Support Homelab
 
-# IT Support Home Lab
+A hands-on IT Support portfolio documenting my practical exercises, troubleshooting investigations, and simulated service desk scenarios using a virtualized Windows environment.
 
 ## Project Overview
 
-This repository documents my hands-on learning and practical exercises in IT Support, Helpdesk, and Service Desk operations.
+This repository showcases my ongoing development of practical IT Support skills through a self-managed homelab.
 
-The project simulates a small corporate IT environment where I practise common IT administration, troubleshooting, user account management, and service desk responsibilities.
+The project focuses on Windows troubleshooting, network configuration, Active Directory administration, Microsoft 365, and common service desk scenarios.
 
-It is intended to refresh my existing IT support knowledge and strengthen my practical understanding of modern workplace technologies.
+Each exercise is documented using a ticket-based format that includes the reported issue, investigation, troubleshooting steps, resolution, and verification.
+
+## Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Virtualization | Oracle VirtualBox |
+| Host Operating System | Linux Mint 22.2 |
+| Server Operating System | Windows Server 2022 |
+| Client Operating System | Windows 10 / Windows 11 |
+| Directory Services | Active Directory Domain Services |
+| Network Environment | VirtualBox virtual networking |
+
+## Repository Contents
+
+### 01. Windows Troubleshooting
+Windows operating system administration, system tools, security settings, software, printer, and file troubleshooting.
+
+### 02. Network Troubleshooting
+IP configuration, DNS, connectivity testing, network shares, and network troubleshooting commands.
+
+### 03. Active Directory
+Domain controller administration, user and group management, organizational units, Group Policy, and access permissions.
+
+### 04. Microsoft 365
+Microsoft 365 administration exercises, identity management, mailbox support, and common productivity application issues.
+
+### 05. Service Desk Scenarios
+Simulated support tickets involving common end-user technical issues and troubleshooting workflows.
+
+### 06. Knowledge Base
+Reusable technical guides, troubleshooting references, and IT support procedures.
+
+## Documentation Format
+
+Each troubleshooting exercise may include:
+
+- Issue description
+- Symptoms and initial observations
+- Troubleshooting and investigation
+- Root cause
+- Resolution
+- Verification and testing
+- Prevention and recommendations
+- Screenshots and supporting evidence
 
 ## Technologies and Tools
 
-- Windows Server 2025 Evaluation
-- Windows 11 Enterprise Evaluation
-- Oracle VirtualBox
+- Windows 10 / Windows 11
+- Windows Server
 - Active Directory Domain Services
 - Group Policy
-- Microsoft 365 Administration (guided learning and lab exercises)
-- Microsoft Entra ID
-- Microsoft Intune fundamentals
-- PowerShell
-- TCP/IP, DNS, DHCP and network troubleshooting
-
-## Lab Objectives
-
-- Configure a Windows Server domain controller.
-- Create and manage Active Directory users and groups.
-- Configure Organizational Units and Group Policy.
-- Join Windows client machines to a domain.
-- Practise account provisioning, password resets and access management.
-- Study Microsoft 365 user and license administration.
-- Troubleshoot common Windows, application, printer and network issues.
-- Simulate helpdesk tickets, escalations and knowledge base documentation.
-
-## Project Structure
-
-Each folder contains practical exercises, technical notes, troubleshooting scenarios, and screenshots documenting my progress.
+- Oracle VirtualBox
+- Command Prompt and PowerShell
+- Windows networking and administration tools
 
 ## Disclaimer
 
-This is a personal training environment using fictional users, systems, and data. It is not a production corporate environment.
+This is a personal learning homelab. All incidents and user scenarios are simulated for educational and portfolio purposes. No production systems or real customer data are involved.
+
+## Project Status
+
+This repository is continuously updated as I complete additional exercises and expand my homelab environment.
