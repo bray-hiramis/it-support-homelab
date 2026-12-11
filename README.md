@@ -17,13 +17,19 @@ Each exercise is documented using a ticket-based format that includes the report
 | Virtualization | Oracle VirtualBox |
 | Host Operating System | Linux Mint 22.2 |
 | Server Operating System | Windows Server 2022 |
-| Client Operating System | Windows 10 / Windows 11 |
+| Client Operating System | Windows 11 |
 | Directory Services | Active Directory Domain Services |
 | Network Environment | VirtualBox virtual networking |
 
 ## Repository Contents
 
-### 01. Windows Troubleshooting
+### 00. Homelab Infrastructure
+1. [Lab Architecture](/00-homelab-infrastructure/01-lab-architecture.md)
+2. [VirtualBox Configuration](/00-homelab-infrastructure/02-virtualbox-configuration.md)
+3. [Windows Server Installation](/00-homelab-infrastructure/03-windows-server-installation.md)
+
+
+<!-- ### 01. Windows Troubleshooting
 Windows operating system administration, system tools, security settings, software, printer, and file troubleshooting.
 
 ### 02. Network Troubleshooting
@@ -39,7 +45,7 @@ Microsoft 365 administration exercises, identity management, mailbox support, an
 Simulated support tickets involving common end-user technical issues and troubleshooting workflows.
 
 ### 06. Knowledge Base
-Reusable technical guides, troubleshooting references, and IT support procedures.
+Reusable technical guides, troubleshooting references, and IT support procedures. -->
 
 ## Documentation Format
 
