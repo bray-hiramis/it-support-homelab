@@ -8,13 +8,13 @@ In this section, I will demonstrate how to set up the IP addresses and DNS of al
 ## Requirements
 | VM Name | IP Address | Subnet Mask | Gateway | Preferred DNS |
 | ------- | ---------- | ----------- | ------- | ------------- |
-| DC01 | 10.10.10.10 | TBD | TBD | 1.1.1.1 or 8.8.8.8 |
-| FS01 | 10.10.10.20 | TBD | TBD | 10.10.10.10 |
-| ADM01 | 10.10.10.30 | TBD | TBD | 10.10.10.10 |
-| HD01 | 10.10.10.40 | TBD | TBD | 10.10.10.10 |
-| CLIENT01 | 10.10.10.50 | TBD | TBD | 10.10.10.10 |
-| CLIENT02 | 10.10.10.60 | TBD | TBD | 10.10.10.10 |
-| CLIENT03 | 10.10.10.70 | TBD | TBD | 10.10.10.10 |
+| DC01 | 10.10.10.10 | 255.255.255.0 | 10.10.10.1 | 1.1.1.1 or 8.8.8.8 |
+| FS01 | 10.10.10.20 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| ADM01 | 10.10.10.30 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| HD01 | 10.10.10.40 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| CLIENT01 | 10.10.10.50 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| CLIENT02 | 10.10.10.60 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| CLIENT03 | 10.10.10.70 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
 
 ## Configuration
 
@@ -69,7 +69,7 @@ To confirm it, press **CTRL + R** and type **CMD**, and click **OK** or press EN
 
 16. Close the Ethernet 2 Properties.
 17. Close the Network Connection settings.
-18. To confirm the new IP address, go back to **CMD** again, and type **ipconfig /all**
+18. To confirm the new IP address, go back to **CMD** again, and type ```ipconfig /all```
 <img src="/_assets/00-homelab-setup/ipsetup-14.png">
 
 >[!IMPORTANT]
@@ -121,7 +121,7 @@ To confirm it, press **CTRL + R** and type **CMD**, and click **OK** or press EN
       - And click **OK**
 <img src="/_assets/00-homelab-setup/ipsetup-23.png">
 
-12. Close all window and open **CMD** and type **ipconfig /all** to confirm the changes are successfull.
+12. Close all window and open **CMD** and type ```ipconfig /all``` to confirm the changes are successful.
 
 > [!IMPORTANT]
 > Repeat the same Rename this PC process for the **HD01**, **CLIENT01**, **CLIENT02**, **CLIENT03** and use the following IP address and DNS server accordingly for these machines.
@@ -152,3 +152,5 @@ To confirm it, press **CTRL + R** and type **CMD**, and click **OK** or press EN
 
 > [!NOTE]
 > All the machines are **not** yet connected to the DC01 machine. Over the next few sections, we will deploy the AD DS for DC01 and join the rest of the machines to the Domain.
+
+[Go to the next section: Deploy Active Directory and Domain Services](/00-homelab-infrastructure/06-deploy-active-directory-domain-services.md)

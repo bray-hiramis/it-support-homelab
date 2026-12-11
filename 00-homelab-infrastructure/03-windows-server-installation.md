@@ -9,7 +9,7 @@ In this section, I will be demonstrating how to install Windows Server 2022 in D
 Download the Windows server 2022 ISO from the Official Microsoft Website: https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022
 
 > [!NOTE]
-> Save the ISO file to your prefered folder. For my case, I created a folder named **ISO**.
+> Save the ISO file to your preferred folder. For my case, I created a folder named **ISO**.
 
 ## Windows server installation
 

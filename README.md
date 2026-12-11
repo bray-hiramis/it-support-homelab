@@ -27,8 +27,10 @@ Each exercise is documented using a ticket-based format that includes the report
 1. [Lab Architecture](/00-homelab-infrastructure/01-lab-architecture.md)
 2. [VirtualBox Configuration](/00-homelab-infrastructure/02-virtualbox-configuration.md)
 3. [Windows Server Installation](/00-homelab-infrastructure/03-windows-server-installation.md)
-3. [Windows Client Installation](/00-homelab-infrastructure/04-windows-client-installation.md)
-3. [Initial Machine Configuration](/00-homelab-infrastructure/05-initial-machine-configuration.md)
+4. [Windows Client Installation](/00-homelab-infrastructure/04-windows-client-installation.md)
+5. [Initial Machine Configuration](/00-homelab-infrastructure/05-initial-machine-configuration.md)
+6. [Deploy Active Directory Domain Services](/00-homelab-infrastructure/06-deploy-active-directory-domain-services.md)
+7. [Join Member Machine to the Domain](/00-homelab-infrastructure/07-join-member-machine-to-domain.md)
 
 
 <!-- ### 01. Windows Troubleshooting

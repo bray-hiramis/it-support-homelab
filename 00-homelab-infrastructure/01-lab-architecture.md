@@ -3,7 +3,7 @@
 ## Project Overview
 
 ### Objective
-In this project, I will be demonstrating how to setup my personal homelab. I will be simulating a real world IT Company Infrastracture in a Virtualize Environment. By the end of this documentation, I will be able to demonstrate my skills in Virtualization, OS installation, Active Directory Domain Services Deployment, and DNS/Domain joining.
+In this project, I will be demonstrating how to setup my personal homelab. I will be simulating a real world IT Company Infrastracture in a Virtualized Environment. By the end of this documentation, I will be able to demonstrate my skills in Virtualization, OS installation, Active Directory Domain Services Deployment, and DNS/Domain joining.
 
 ### Scope
 The project will have the following components:
@@ -60,12 +60,12 @@ Aside from a capable machine, we also need the following software below:
 
 | VM Name | IP Address | Subnet Mask | Gateway | Preferred DNS |
 | ------- | ---------- | ----------- | ------- | ------------- |
-| DC01 | 10.10.10.10 | TBD | TBD | 1.1.1.1 or 8.8.8.8 |
-| FS01 | 10.10.10.20 | TBD | TBD | 10.10.10.10 |
-| ADM01 | 10.10.10.30 | TBD | TBD | 10.10.10.10 |
-| HD01 | 10.10.10.40 | TBD | TBD | 10.10.10.10 |
-| CLIENT01 | 10.10.10.50 | TBD | TBD | 10.10.10.10 |
-| CLIENT02 | 10.10.10.60 | TBD | TBD | 10.10.10.10 |
-| CLIENT03 | 10.10.10.70 | TBD | TBD | 10.10.10.10 |
+| DC01 | 10.10.10.10 | 255.255.255.0 | 10.10.10.1 | 1.1.1.1 or 8.8.8.8 |
+| FS01 | 10.10.10.20 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| ADM01 | 10.10.10.30 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| HD01 | 10.10.10.40 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| CLIENT01 | 10.10.10.50 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| CLIENT02 | 10.10.10.60 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
+| CLIENT03 | 10.10.10.70 | 255.255.255.0 | 10.10.10.1 | 10.10.10.10 |
 
 [Go to the next section: VirtualBox Configuration](/00-homelab-infrastructure/02-virtualbox-configuration.md)

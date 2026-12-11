@@ -22,7 +22,7 @@ Download the Windows 11 Enterprise ISO from the Official Microsoft Website: http
 4. In the Select keyboard settings, leave it as default and click **Next**.
 <img src="/_assets/00-homelab-setup/virtualmachine-osinstallation15.png">
 
-5. In the Select setup option, choose *Install Windows 11*, check the *I agree everything with be deleted...*, and click **Next**.
+5. In the Select setup option, choose *Install Windows 11*, check the *I agree everything will be deleted...*, and click **Next**.
 <img src="/_assets/00-homelab-setup/virtualmachine-osinstallation16.png">
 
 6. Accept the license term.
