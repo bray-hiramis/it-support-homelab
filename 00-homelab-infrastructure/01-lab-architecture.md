@@ -44,10 +44,12 @@ Aside from a capable machine, we also need the following software below:
 | DC01 | Windows Server 2022 | Domain Controller | 4GB | 2 cores |
 | FS01 | Windows Server 2022 | File Server | 4GB | 2 cores |
 | ADM01 | Windows 11 Enterprise | Administrator Workstation | 4GB | 2 cores |
-| HD01 | Windows 11 Enterprise | Helpdesk Workstation | 3GB | 2 cores |
-| CLIENT01 | Windows 11 Enterprise | Client Workstation | 3GB | 2 cores |
-| CLIENT02 | Windows 11 Enterprise | Client Workstation | 3GB | 2 cores |
-| CLIENT03 | Windows 11 Enterprise | Client Workstation | 3GB | 2 cores |
+| HD01 | Windows 11 Enterprise | Helpdesk Workstation | 4GB | 2 cores |
+| CLIENT01 | Windows 11 Enterprise | Client Workstation | 4GB | 2 cores |
+| CLIENT02 | Windows 11 Enterprise | Client Workstation | 4GB | 2 cores |
+| CLIENT03 | Windows 11 Enterprise | Client Workstation | 4GB | 2 cores |
+
+<img src="/_assets/00-homelab-setup/virtualmachineconfig10.png" alt="Network topology diagram of my personal homelab.">
 
 ### Network Topology Diagram
 <img src="/_assets/00-homelab-setup/Homelab Topology.png" alt="Network topology diagram of my personal homelab.">

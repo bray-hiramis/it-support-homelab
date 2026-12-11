@@ -15,7 +15,7 @@ In this section, I will be demonstrating how to setup the Virtual Machines for m
 <img src="/_assets/00-homelab-setup/virtualmachineconfig01.png">
 
 2. Set the VM Name to DC01.
-3. Select the ISO Image.
+3. Select the ISO Image of Windows Server 2022.
 4. Uncheck the <i>Proceed with Unattended Installation</i>
 <img src="/_assets/00-homelab-setup/virtualmachineconfig02.png">
 
@@ -37,7 +37,7 @@ In this section, I will be demonstrating how to setup the Virtual Machines for m
 <img src="/_assets/00-homelab-setup/virtualmachineconfig01.png">
 
 2. Set the VM Name to ADM01.
-3. Select the ISO Image.
+3. Select the ISO Image for Windows 11 Enterprise.
 4. Uncheck the <i>Proceed with Unattended Installation</i>
 <img src="/_assets/00-homelab-setup/virtualmachineconfig05.png">
 
@@ -61,7 +61,7 @@ In this section, I will be demonstrating how to setup the Virtual Machines for m
 <img src="/_assets/00-homelab-setup/virtualmachineconfig07.png">
 
 5. Expand the <strong>Specify virtual hardware</strong>.
-6. Set the Base Memory to 3096 MB.
+6. Set the Base Memory to 4096 MB.
 7. Set the Number of CPUs to 2.
 <img src="/_assets/00-homelab-setup/virtualmachineconfig08.png">
 
@@ -100,4 +100,4 @@ In this section, I will be demonstrating how to setup the Virtual Machines for m
 > [!IMPORTANT]
 > The Adapter 1 will serve as our Internal Network in order for the FS01, ADM01, HD01, CLIENT01-03 workstations to connect/communicate with DC01 through DNS and Domain joining. The Adapter 2 is only used for internet connection.
 
-[Got to the next section: Windows Server 2022 installation](/00-homelab-infrastructure/03-windows-server-installation.md)
+[Go to the next section: Windows Server 2022 installation](/00-homelab-infrastructure/03-windows-server-installation.md)

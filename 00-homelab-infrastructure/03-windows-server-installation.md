@@ -6,8 +6,7 @@
 In this section, I will be demonstrating how to install Windows Server 2022 in DC01 and FS01 machine.
 
 ## Prerequisite
-Download the Windows server 2022 ISO from the Official Microsoft Website.
-Windows Server 2022 ISO: https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022
+Download the Windows server 2022 ISO from the Official Microsoft Website: https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022
 
 > [!NOTE]
 > Save the ISO file to your prefered folder. For my case, I created a folder named **ISO**.
@@ -40,3 +39,23 @@ Windows Server 2022 ISO: https://www.microsoft.com/en-us/evalcenter/download-win
 
 8. Once the installation is complete, the machine will automatically restart.
 <img src="/_assets/00-homelab-setup/virtualmachine-osinstallation08.png">
+
+9. In the initial Windows Server 2022 setup, set the password and click **Finish**.
+   - For this demonstration, use the password below:
+      - Password: *Welcome123*
+<img src="/_assets/00-homelab-setup/virtualmachine-osinstallation09.png">
+
+10. To access the login screen, press CTRL + ALT + DELETE
+      - In virtualbox, click on *Input > Keyboard > Insert Ctrl-Alt-Del* or,
+      - Host (Right CTRL key) + Del
+   <img src="/_assets/00-homelab-setup/virtualmachine-osinstallation10.png">
+   <img src="/_assets/00-homelab-setup/virtualmachine-osinstallation11.png">
+   <img src="/_assets/00-homelab-setup/virtualmachine-osinstallation12.png">
+
+> [!NOTE]
+> In the next few sections, we will configure the IPv4 of this workstation and promote it to a Domain Controller.
+
+> [!NOTE]
+> We can follow the same steps to install the Windows Server 2022 to the **FS01** workstation.
+
+[Go to the next section: Windows Client Installation](/00-homelab-infrastructure/04-windows-client-installation.md)
