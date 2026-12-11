@@ -27,6 +27,8 @@ Each exercise is documented using a ticket-based format that includes the report
 1. [Lab Architecture](/00-homelab-infrastructure/01-lab-architecture.md)
 2. [VirtualBox Configuration](/00-homelab-infrastructure/02-virtualbox-configuration.md)
 3. [Windows Server Installation](/00-homelab-infrastructure/03-windows-server-installation.md)
+3. [Windows Client Installation](/00-homelab-infrastructure/04-windows-client-installation.md)
+3. [Initial Machine Configuration](/00-homelab-infrastructure/05-initial-machine-configuration.md)
 
 
 <!-- ### 01. Windows Troubleshooting

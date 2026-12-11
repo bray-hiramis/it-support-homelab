@@ -46,7 +46,7 @@ Download the Windows 11 Enterprise ISO from the Official Microsoft Website: http
 
 12. In this demo, we will not be needing to add an additional keyboard, click **Skip**.
 13. The Windows 11 will look for an update and the machine will restart automatically.
-14. In the Microsoft Sign in page, click on *Sign-in options* and click **Next**.
+14. In the Microsoft Sign in page, click on *Sign-in options*.
 <img src="/_assets/00-homelab-setup/virtualmachine-osinstallation24.png">
 
 15. In the Sign-in options, choose *Domain joined instead*.
@@ -84,3 +84,4 @@ Download the Windows 11 Enterprise ISO from the Official Microsoft Website: http
 >
 > Ensure to name the local machine according to the Name of the Virtual Machine.
 
+[Go to the next section: Initial Machine Configuration](/00-homelab-infrastructure/05-initial-machine-configuration.md)
