@@ -32,6 +32,8 @@ Each exercise is documented using a ticket-based format that includes the report
 6. [Deploy Active Directory Domain Services](/00-homelab-infrastructure/06-deploy-active-directory-domain-services.md)
 7. [Join Member Machine to the Domain](/00-homelab-infrastructure/07-join-member-machine-to-domain.md)
 
+### 01. Active Directory
+1. [Active Directory Organization](/01-active-directory/01-active-directory-organization.md)
 
 <!-- ### 01. Windows Troubleshooting
 Windows operating system administration, system tools, security settings, software, printer, and file troubleshooting.

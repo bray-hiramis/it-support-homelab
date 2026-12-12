@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="prtHgNgQTEPvFCAcTncT" name="Page-1">
+    <mxGraphModel dx="2002" dy="1223" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#006EAF;strokeWidth=1;fontSize=13;fontColor=#ffffff;fillColor=#1ba1e2;" value="" vertex="1">
+          <mxGeometry height="140" width="360" x="250" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=25;fontColor=#1B1F24;" value="Executive Management" vertex="1">
+          <mxGeometry height="75" width="300" x="280" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Company Leadership" vertex="1">
+          <mxGeometry height="30" width="220" x="320" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b46504;strokeWidth=1;fontSize=13;fillColor=#fad7ac;" value="" vertex="1">
+          <mxGeometry height="140" width="360" x="-50" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=25;fontColor=#1B1F24;" value="Human Resources" vertex="1">
+          <mxGeometry height="60" width="300" x="-20" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="HR" vertex="1">
+          <mxGeometry height="30" width="220" x="20" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b46504;strokeWidth=1;fontSize=13;fillColor=#fad7ac;" value="" vertex="1">
+          <mxGeometry height="140" width="360" x="-50" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=25;fontColor=#1B1F24;" value="Information Technology" vertex="1">
+          <mxGeometry height="60" width="300" x="-20" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="IT" vertex="1">
+          <mxGeometry height="30" width="220" x="20" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b46504;strokeWidth=1;fontSize=13;fillColor=#fad7ac;" value="" vertex="1">
+          <mxGeometry height="140" width="360" x="570" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=25;fontColor=#1B1F24;" value="Finance" vertex="1">
+          <mxGeometry height="60" width="300" x="600" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="FIN" vertex="1">
+          <mxGeometry height="30" width="220" x="640" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b46504;strokeWidth=1;fontSize=13;fillColor=#fad7ac;" value="" vertex="1">
+          <mxGeometry height="140" width="360" x="570" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=25;fontColor=#1B1F24;" value="Operations" vertex="1">
+          <mxGeometry height="60" width="300" x="600" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="QH1AvLv5JzwqHMWfskdp-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="OPS" vertex="1">
+          <mxGeometry height="30" width="220" x="640" y="595" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
